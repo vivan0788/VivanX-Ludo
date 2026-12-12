@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vivanx-ludo.vercel.app/sitemap.xml
